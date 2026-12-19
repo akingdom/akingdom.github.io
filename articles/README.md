@@ -110,6 +110,7 @@ done
 | **[Apple Developer External Content](apple-developer-external-content)** | 2024 | Notes on external content guidelines for Apple developers. |
 | **[Global Developer Experience and System Design Mandate](Global_Developer_Experience-and-System_Design_Mandate)** | 2026 | A manifesto on improving global developer experience and system design. |
 | **[Governing Autonomous Systems](Governing_Autonomous_Systems)** | 2026 | Explores the challenges and principles of governing autonomous systems. |
+| **[Hindsight 8-Bit to Edge-AI Silicon](hindsight-silicon-8bit-to-edge-ai)** | 2026 | Rethinking 1978 8-bit CPU limits for modern deterministic edge-AI co-processors (CC-BY 4.0). |
 | **[Limits of Simplified AI Architecture](limits_of_simplified_AI_architecture)** | 2025 | Discusses the limitations of overly simplified AI architectures. |
 | **[Optimizing Communication with AI](optimizing_communication_with_ai)** | 2025 | Explores ways to improve human‑AI communication effectiveness. |
 | **[Programming Advice AK](Programming-Advice-AK)** | 2025 | Personal programming tips and experience‑based advice. |
